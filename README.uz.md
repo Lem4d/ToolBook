@@ -13,9 +13,21 @@
 
 [English](README.md) · [O'zbekcha](README.uz.md)
 
-[![Release](https://img.shields.io/github/v/release/Yescrypt/ToolBook?color=E0A84F&labelColor=0B1220)](https://github.com/Yescrypt/ToolBook/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/Yescrypt/ToolBook/ci.yml?branch=main&label=CI&labelColor=0B1220)](https://github.com/Yescrypt/ToolBook/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-38BDF8?labelColor=0B1220)](LICENSE)
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-38BDF8?style=for-the-badge&labelColor=0B1220"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/Linux%20·%20macOS%20·%20Windows-supported-22C55E?style=for-the-badge&labelColor=0B1220">
+  <a href="https://github.com/Yescrypt/ToolBook/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Yescrypt/ToolBook?style=for-the-badge&color=E0A84F&labelColor=0B1220"></a>
+</p>
+
+<p align="center">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite%20FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Offline" src="https://img.shields.io/badge/100%25-offline-111A2E?style=flat-square">
+  <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-111A2E?style=flat-square">
+</p>
 
 ![ToolBook: nmap buyruqlari target uchun to'ldirilgan, Info paneli ochiq](assets/screenshots/tool-dark.png)
 
