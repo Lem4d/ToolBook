@@ -3,6 +3,10 @@
   Copyright (c) 2026/2027 outis (Yescrypt). MIT License.
 -->
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/17aebdfe-1769-430d-b341-abc61b642c7a" alt="ToolBook by Yescrypt: offline command book for pentest, bug bounty and CLI tools" width="760">
+</p>
+
 # ToolBook: offline pentest & bug bounty command cheat sheet
 
 **ToolBook** is a self-hosted, offline web app with **2,000+ ready-to-copy commands** for `nmap`, `ffuf`, `sqlmap`, `nuclei`, `hydra`, Metasploit and 120+ other security and command-line tools. Every command comes with a plain-language explanation in English and Uzbek. Enter your target once, the commands fill themselves in, and you press **Copy**. It never runs anything and sends nothing anywhere.

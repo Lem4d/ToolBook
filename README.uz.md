@@ -3,6 +3,10 @@
   Copyright (c) 2026/2027 outis (Yescrypt). MIT License.
 -->
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/17aebdfe-1769-430d-b341-abc61b642c7a" alt="ToolBook by Yescrypt: offline command book for pentest, bug bounty and CLI tools" width="760">
+</p>
+
 # ToolBook: oflayn pentest va bug bounty buyruqlar shpargalkasi (cheat sheet)
 
 **ToolBook** — o'z kompyuteringizda ishlaydigan, oflayn veb-ilova: `nmap`, `ffuf`, `sqlmap`, `nuclei`, `hydra`, Metasploit va yana 120 dan ortiq xavfsizlik va buyruq qatori vositalari uchun **2000 dan ortiq tayyor buyruq**. Har bir buyruqning o'zbekcha va inglizcha tushunarli izohi bor. Targetni bir marta kiritasiz, buyruqlar o'zi to'ldiriladi, siz **Copy** bosasiz. Ilova hech narsani ishga tushirmaydi va hech qayerga ma'lumot yubormaydi.
